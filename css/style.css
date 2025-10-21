@@ -1,0 +1,78 @@
+
+.box {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;  
+  align-items: center;
+  padding-top: 150px;           
+  padding-bottom: 100px;
+  padding-left: 0;              
+}
+
+.bg-grey {
+    background-color: #E1E1E2;
+}
+.sriracha33 {
+    font-family: 'Sriracha', cursive;
+    font-weight: 350;
+    color: rgb(0, 0, 0);
+    font-size: 25px;
+}
+.sriracha {
+    font-family: 'Sriracha', cursive;
+    font-weight: 450;
+    color: rgb(255, 88, 22);
+    font-size: 35px;
+}
+
+.sriracha1 {
+    font-family: 'Sriracha', cursive;
+    font-weight: 400;
+    color: rgb(0, 0, 0);
+    font-size: 40px;
+}
+
+.sriracha2 {
+    font-family: 'Sriracha', cursive;
+    font-weight: 300;
+    color: rgb(255, 88, 22);
+    font-size: 30px;
+}
+
+.chonburi {
+    font-family: 'Chonburi', cursive;
+    font-weight: 400;
+    font-size: 30px;
+}
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: rgb(255, 88, 22);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+body {
+  padding-top: 70px;
+}
+.navbar-nav .nav-link {
+    font-family: 'Sriracha', cursive;  /* หรือฟ้อนต์อื่นที่ต้องการ */
+    font-size: 18px;                   /* ปรับขนาดตามชอบ */
+    font-weight: 150;                  /* ความหนาของฟ้อนต์ */
+    color: white;                     /* สีข้อความ */
+}
+.image-container {
+  text-align: center;      /* จัดให้อยู่กลางแนวนอน */
+  margin-top: 50px;        /* เว้นช่องว่างด้านบน */
+  margin-bottom: 30px;     /* เว้นช่องว่างด้านล่าง */
+}
+.image-container img {
+  max-width: 700px; /* ปรับขนาดตามที่ต้องการ */
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto; /* กึ่งกลางภาพ */
+}
+
